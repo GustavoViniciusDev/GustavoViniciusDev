@@ -1,162 +1,193 @@
 
-<h1 align="center">Gustavo Vinicius</h1>
+<div align="center">
 
-<h3 align="center">
-  Founder & Software Engineer
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=200&section=header&text=Gustavo%20Vinicius&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20Software%20Engineer&descSize=17&descAlignY=58&descColor=a1a1aa" />
 
-<p align="center">
-  <a href="https://github.com/GustavoViniciusDev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=64748B&center=true&vCenter=true&width=700&lines=Founder+of+Karyven+%26+Vesuno;Software+Engineer+with+6%2B+Years+of+Experience;Building+Products+That+Solve+Real+Problems;Software+Architecture+%7C+Technology+%7C+Business" alt="Professional introduction" />
-  </a>
-</p>
+**Engineering software. Building products. Creating lasting value.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gustavoviniciusdev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://karyven.com/">
-    <img src="https://img.shields.io/badge/Karyven-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Karyven" />
-  </a>
-  <a href="https://gustavovinicius.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:gustavo.vinicius.caes@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<br/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavoviniciusdev/)
+[![Karyven](https://img.shields.io/badge/Karyven-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://karyven.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://gustavovinicius.vercel.app/)
+[![Email](https://img.shields.io/badge/Contact-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavo.vinicius.caes@gmail.com)
 
-## About Me
+</div>
 
-I'm a **Founder and Senior Software Engineer with over 6 years of professional experience** building software, designing scalable architectures, and transforming complex business requirements into reliable digital products.
+<br/>
 
-Throughout my career, I've worked across different industries, developing enterprise applications, financial systems, payment integrations, process automation, and platforms serving tens of thousands of users.
+## 01 — About
 
-My background also includes teaching software development at SENAI, where I helped prepare new developers for the technology industry.
+I'm a **Founder and Senior Software Engineer** with over **6 years of professional experience**, working at the intersection of technology, product development, and business strategy.
 
-Today, I'm fully dedicated to building **Karyven** and **Vesuno**, combining software engineering, entrepreneurship, product development, and business strategy.
+My journey spans software architecture, financial systems, enterprise applications, process automation, and platforms serving tens of thousands of users. I've also worked as a software development instructor at SENAI, contributing to the education of the next generation of technology professionals.
 
-I believe technology should not exist for its own sake. It should solve meaningful problems, simplify operations, and create measurable business value.
+Today, I'm dedicated to building **Karyven** and **Vesuno**, transforming complex challenges into meaningful, scalable digital products.
 
----
+<div align="center">
 
-## What I'm Building
+<br/>
 
-### Karyven — Founder
+| **6+** | **65K+** | **2** |
+| :---: | :---: | :---: |
+| Years of experience | Users served by platforms I've worked on | Ventures I'm building |
 
-**Software Engineering & Technology Solutions**
+</div>
 
-Karyven is a technology company focused on designing and developing custom software solutions that help businesses operate more efficiently and scale sustainably.
+<br/>
 
-Our areas of focus include:
+## 02 — Ventures
 
-- Custom software development
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### KARYVEN
+
+`FOUNDER` · `TECHNOLOGY COMPANY`
+
+A technology company focused on building reliable, scalable software solutions for modern businesses.
+
+**Core capabilities**
+
+- Custom software engineering
 - Business process automation
-- API development and system integrations
-- Web applications and SaaS platforms
 - Artificial intelligence solutions
-- Software architecture and digital transformation
+- System architecture and integrations
+- Digital product development
 
-**Website:** [karyven.com](https://karyven.com/)
+<br/>
 
-### Vesuno — Founder
+[**Explore Karyven ↗**](https://karyven.com/)
 
-**Dental Practice Management SaaS**
+</td>
+<td width="50%" valign="top">
 
-Vesuno is a software product developed by Karyven to simplify and modernize dental practice management.
+### VESUNO
 
-Our mission is to reduce operational complexity and help dental professionals dedicate more time to patient care through an integrated digital platform.
+`FOUNDER` · `HEALTHTECH SAAS`
 
-The product is being built around:
+A digital product by Karyven, designed to simplify dental practice management and improve the everyday experience of healthcare professionals.
 
-- Patient and clinical record management
-- Intelligent appointment scheduling
-- Financial and operational management
+**Product vision**
+
+- Clinical and patient management
+- Intelligent scheduling
+- Financial management
 - Workflow automation
-- Secure and scalable infrastructure
-- A modern, mobile-first user experience
+- Integrated digital experiences
 
----
+<br/>
 
-## Engineering Expertise
+**Currently in development**
 
-| Area | Expertise |
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 03 — Engineering
+
+> Technology is a means to solve meaningful problems, not an end in itself.
+
+I believe great software emerges from the balance between thoughtful architecture, business understanding, technical discipline, and an uncompromising commitment to quality.
+
+| Discipline | Focus |
 | :--- | :--- |
-| Software Architecture | Modular architecture, SOLID, Clean Code, domain modeling |
-| Backend Engineering | PHP, Laravel, Node.js, TypeScript, REST APIs |
-| Frontend Engineering | React, Next.js, Vue.js, Tailwind CSS |
-| Mobile Development | Flutter, React Native |
-| Data & Persistence | PostgreSQL, MySQL, Redis |
-| Infrastructure | Docker, AWS, CI/CD, GitHub Actions |
-| Software Quality | TDD, automated testing, code review, security |
-| Product Engineering | SaaS, multi-tenancy, integrations, automation |
-| AI Engineering | AI-assisted development, agentic workflows, context engineering |
+| **Architecture** | Scalable systems, modular design, domain modeling |
+| **Engineering** | Full-stack development, APIs, distributed workflows |
+| **Quality** | TDD, automated testing, security by design |
+| **Infrastructure** | Containers, cloud services, CI/CD |
+| **Product** | SaaS, multi-tenancy, automation, user experience |
+| **Artificial Intelligence** | Agentic workflows, context engineering, AI-assisted development |
+| **Business** | Product strategy, entrepreneurship, sustainable growth |
+
+<br/>
+
+## 04 — Technology
+
+<div align="center">
+
+**Languages & Backend**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,js,nestjs&theme=dark" />
+
+<br/><br/>
+
+**Frontend & Mobile**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,flutter&theme=dark" />
+
+<br/><br/>
+
+**Data & Infrastructure**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws,linux&theme=dark" />
+
+<br/><br/>
+
+**Engineering & Design**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma&theme=dark" />
+
+</div>
+
+<br/>
+
+## 05 — Principles
+
+```text
+01.  Build products, not just features.
+02.  Solve problems before choosing technologies.
+03.  Design for simplicity, reliability, and scale.
+04.  Treat security and quality as foundations.
+05.  Use AI to amplify human engineering capabilities.
+06.  Think long-term. Execute with discipline.
+```
+
+<br/>
+
+## 06 — GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GustavoViniciusDev&show_icons=true&hide_title=true&include_all_commits=true&rank_icon=github&bg_color=09090b&title_color=fafafa&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&border_radius=10" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoViniciusDev&layout=compact&langs_count=8&bg_color=09090b&title_color=fafafa&text_color=a1a1aa&border_color=27272a&border_radius=10" />
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoViniciusDev&bg_color=09090b&color=a1a1aa&line=d4d4d8&point=ffffff&area=true&area_color=27272a&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
+
+</div>
+
+<br/>
 
 ---
 
-## Technology Stack
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,js,react,nextjs,vue,tailwind,flutter,postgres,mysql,redis,docker,aws,linux,git,github,githubactions,figma&perline=10" alt="Technology stack" />
-</p>
+### Let's build something meaningful.
 
----
+Open to strategic partnerships, business opportunities,  
+and conversations about technology, products, and innovation.
 
-## Engineering Philosophy
+<br/>
 
-I approach software engineering as a combination of technical excellence, business understanding, and long-term thinking.
+[**karyven.com**](https://karyven.com/) · [**LinkedIn**](https://www.linkedin.com/in/gustavoviniciusdev/) · [**Portfolio**](https://gustavovinicius.vercel.app/)
 
-- Build products, not just features.
-- Prioritize simplicity without compromising scalability.
-- Treat security and software quality as foundational requirements.
-- Make architectural decisions based on real business needs.
-- Use artificial intelligence to amplify engineering capabilities, not replace critical thinking.
-- Deliver measurable value through technology.
-- Continuously learn, experiment, and improve.
+<br/>
 
----
+<sub>FOUNDER OF KARYVEN & VESUNO — BRAZIL</sub>
 
-## Current Focus
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=100&section=footer" />
 
-- Building and growing Karyven as a software engineering company.
-- Developing Vesuno as a scalable SaaS product.
-- Designing sustainable software architectures.
-- Exploring AI-driven engineering and intelligent automation.
-- Improving product strategy, business development, and leadership.
-- Building a culture of engineering excellence.
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoViniciusDev&show_icons=true&hide_title=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoViniciusDev&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=GustavoViniciusDev&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
-## Let's Connect
-
-I'm interested in connecting with entrepreneurs, technology professionals, business leaders, and organizations looking to create meaningful solutions through software.
-
-- **LinkedIn:** [Gustavo Vinicius](https://www.linkedin.com/in/gustavoviniciusdev/)
-- **Company:** [Karyven](https://karyven.com/)
-- **Portfolio:** [gustavovinicius.vercel.app](https://gustavovinicius.vercel.app/)
-- **Email:** [gustavo.vinicius.caes@gmail.com](mailto:gustavo.vinicius.caes@gmail.com)
-
----
-
-<p align="center">
-  <strong>Engineering software. Building products. Creating lasting value.</strong>
-</p>
-
-<p align="center">
-  Founder of Karyven & Vesuno · Brazil
-</p>
+</div>
